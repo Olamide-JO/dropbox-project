@@ -1,0 +1,373 @@
+body {
+  margin: 0;
+  font-family: "Atlas Grotesk Web Regular Regular";
+  font-size: 20px;
+}
+
+.textandimage {
+  display: flex;
+  align-items: center;
+  gap: 7em;
+  margin: 0;
+  background-color: rgb(243, 238, 238);
+}
+
+.part1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10em;
+  padding: 3em;
+  margin: 0;
+  background-color: rgb(243, 238, 238);
+}
+
+
+.navbar {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 30;
+}
+
+ul {
+  display: flex;
+  background-color: white;
+  list-style-type: none;
+  margin: 0;
+  justify-content: flex-end;
+  gap: 17px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-style: bold;
+}
+
+.navlogo {
+  background-color: #0061fe;
+  padding: 5px;
+}
+.image1 {
+  width: 40em;
+  height: 42em;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.getstart {
+  background-color: #0061fe;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 40%;
+}
+
+p {
+  color: grey;
+}
+
+.freetrial {
+  background-color: #0061fe;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 20px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  background-color: #0061fe;
+}
+
+.animation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+}
+
+.slidecontainer {
+  overflow: hidden;
+  position: relative;
+}
+
+.animephotos {
+  display: flex;
+  gap: 2em;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+  flex-wrap: nowrap;
+}
+
+.pause {
+  border: 1px solid black;
+  border-radius: 100%;
+  padding: 10px;
+}
+
+.play {
+  height: 20px;
+  width: 20px;
+}
+
+.play:hover {
+  cursor: pointer;
+  background-color: rgb(223, 218, 218);
+}
+
+.part2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7em;
+  gap: 2em;
+
+
+    opacity: 0;
+  transform: translateY(50px);
+  /* The transition controls the speed and smoothness */
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+
+.part2.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.part2text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.find {
+  background-color: #f6eeee;
+  border-radius: 20px;
+  padding: 7px;
+  font-size: 14px;
+  width: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.findparagraph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.freetrialbutton {
+  text-decoration: none;
+  border: 3px solid #040404;
+  border-radius: 15px;
+  color: black;
+  padding: 16px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+.imgsamples {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25em;
+  height: 27em;
+}
+
+.samples {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.samplevideo {
+  position: absolute;
+  left: 55%;
+}
+
+.part3text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.part3image {
+  display: flex;
+  position: relative;
+  width: 80%;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.mclarenf1 {
+  width: 25em;
+  height: 27em;
+}
+
+.namevideo {
+  position: absolute;
+  z-index: 60;
+  top: 20%;
+  right: 30%;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 3em;
+}
+
+.unboxlink {
+  text-decoration: none;
+  color: black;
+  text-decoration: underline;
+
+  display: flex;
+  align-items: center;
+}
+
+.part4text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.uploadicon {
+  width: 15px;
+  height: 15px;
+}
+
+.samples2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.namevideo2 {
+  position: absolute;
+  z-index: 60;
+  top: 20%;
+  right: 20%;
+}
+
+.part5 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 7em;
+  gap: 2em;
+  background-color: rgb(1, 1, 1);
+}
+
+.part5text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.freetrialbutton2 {
+  text-decoration: none;
+  border: 3px solid #fdfcfc;
+  border-radius: 15px;
+  color: white;
+  padding: 16px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+.unboxlink2 {
+  text-decoration: none;
+  color: white;
+  text-decoration: underline;
+
+  display: flex;
+  align-items: center;
+}
+
+.padlocklogo {
+  width: 4em;
+  height: 4em;
+}
+
+.text5 {
+  color: white;
+}
+
+.part5images {
+  height: 30em;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+.secphoto {
+  width: 20em;
+  height: 20em;
+  position: absolute;
+  z-index: 1;
+  left: 11%;
+}
+
+.spiralphoto {
+  width: 10em;
+  height: 10em;
+  position: absolute;
+  z-index: 2;
+  left: 11%;
+  top: 17%;
+}
+
+.gamephoto {
+  width: 20em;
+  height: 20em;
+  position: absolute;
+  z-index: 3;
+}
+
+.filephoto {
+  width: 25em;
+  height: 20em;
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+}
